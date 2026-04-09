@@ -1,16 +1,51 @@
-# React + Vite
+# R2Life
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Sobre o Projeto
+O **R2Life** é uma aplicação web desenvolvida para auxiliar no gerenciamento da vida cotidiana, integrando diferentes áreas como estudos, rotina, saúde e desenvolvimento pessoal em uma única plataforma.
 
-Currently, two official plugins are available:
+A aplicação permite que o usuário personalize sua experiência logo no primeiro acesso, escolhendo quais funcionalidades deseja utilizar, tornando o sistema flexível e adaptado às suas necessidades.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Objetivo
+Proporcionar uma ferramenta simples e intuitiva que ajude na organização pessoal, aumentando a produtividade e contribuindo para o bem-estar do usuário.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ⚙️ Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Personalização Inicial
+No primeiro acesso, o usuário pode selecionar quais áreas deseja utilizar:
+
+- Estudos  
+- Rotina  
+- Saúde  
+- Finanças  
+- Desenvolvimento pessoal  
+
+### Dashboard Personalizado
+- Interface dinâmica baseada nas escolhas do usuário  
+- Exibição apenas das funcionalidades selecionadas  
+- Possibilidade de ajuste das preferências  
+
+### Organização de Atividades
+- Criação de tarefas  
+- Planejamento diário  
+- Organização de metas  
+- Controle de hábitos  
+
+---
+
+## Diferenciais
+- Aplicação modular e personalizada  
+- Interface simples e intuitiva  
+- Foco em produtividade e organização pessoal  
+
+---
+
+## Tecnologias Utilizadas
+- **React** – Construção da interface do usuário  
+- **Vite** – Ambiente de desenvolvimento e build  
+- **GitHub** – Controle de versão e repositório remoto  
+- **Netlify** – Deploy contínuo e hospedagem da aplicação  
+
